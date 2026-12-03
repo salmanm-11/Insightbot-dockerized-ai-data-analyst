@@ -1,0 +1,22 @@
+[server]
+maxUploadSize = 10
+
+[theme]
+linkUnderline = true
+baseRadius = "0.5rem"
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#111827"
+borderColor = "#6B7280"
+chartCategoricalColors = ["#1D4ED8", "#0F766E", "#B45309", "#7C3AED", "#BE123C", "#0369A1", "#374151"]
+
+[theme.dark]
+primaryColor = "#1D4ED8"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+borderColor = "#94A3B8"
+chartCategoricalColors = ["#60A5FA", "#2DD4BF", "#FBBF24", "#C084FC", "#FB7185", "#38BDF8", "#CBD5E1"]

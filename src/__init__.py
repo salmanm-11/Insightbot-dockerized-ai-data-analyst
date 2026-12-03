@@ -1,0 +1,1 @@
+"""InsightBot source package."""

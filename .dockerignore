@@ -1,0 +1,31 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Git metadata
+.git
+.gitignore
+.github
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local logs and virtual environments
+logs/
+*.log
+venv/
+.venv/
+env/
+
+# Documentation and editor artifacts
+README.md
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "question": "How many total orders are in the dataset?",
+    "expected": 200,
+    "type": "number"
+  },
+  {
+    "id": 2,
+    "question": "What is the total revenue (sum of total_sales) across all orders?",
+    "expected": 18245,
+    "type": "number"
+  },
+  {
+    "id": 3,
+    "question": "What is the average total_sales per order?",
+    "expected": 91.225,
+    "type": "number"
+  },
+  {
+    "id": 4,
+    "question": "What is the total quantity of items sold across all orders?",
+    "expected": 643,
+    "type": "number"
+  },
+  {
+    "id": 5,
+    "question": "How many distinct products are in the dataset?",
+    "expected": 8,
+    "type": "number"
+  },
+  {
+    "id": 6,
+    "question": "Which region generated the highest total sales?",
+    "expected": "West",
+    "type": "string"
+  },
+  {
+    "id": 7,
+    "question": "Which region generated the lowest total sales?",
+    "expected": "North",
+    "type": "string"
+  },
+  {
+    "id": 8,
+    "question": "What is the total sales in the North region?",
+    "expected": 4132,
+    "type": "number"
+  },
+  {
+    "id": 9,
+    "question": "How many orders are in the Electronics category?",
+    "expected": 56,
+    "type": "number"
+  },
+  {
+    "id": 10,
+    "question": "Which product generated the highest total sales?",
+    "expected": "USB-C Hub",
+    "type": "string"
+  },
+  {
+    "id": 11,
+    "question": "Which product generated the lowest total sales?",
+    "expected": "Cable Organizer",
+    "type": "string"
+  },
+  {
+    "id": 12,
+    "question": "What is the total quantity sold for Wireless Mouse?",
+    "expected": 88,
+    "type": "number"
+  },
+  {
+    "id": 13,
+    "question": "What is the total sales for orders paid by Card?",
+    "expected": 4202,
+    "type": "number"
+  },
+  {
+    "id": 14,
+    "question": "How many orders were paid using UPI?",
+    "expected": 49,
+    "type": "number"
+  },
+  {
+    "id": 15,
+    "question": "How many orders were placed in January 2025?",
+    "expected": 22,
+    "type": "number"
+  },
+  {
+    "id": 16,
+    "question": "Which month (in YYYY-MM format) had the highest total sales?",
+    "expected": "2025-01",
+    "type": "string"
+  },
+  {
+    "id": 17,
+    "question": "Which category has the highest average total_sales per order?",
+    "expected": "Furniture",
+    "type": "string"
+  },
+  {
+    "id": 18,
+    "question": "How many orders have quantity greater than or equal to 4?",
+    "expected": 89,
+    "type": "number"
+  }
+]
