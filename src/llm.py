@@ -8,7 +8,7 @@ import pandas as pd
 from google import genai
 from google.genai import errors, types
 
-from src.config import GEMINI_API_KEY, GEMINI_MODEL
+from src.config import get_setting
 
 SYSTEM_INSTRUCTION = """You are a careful data analyst assistant that writes DuckDB SQL queries.
 Follow these rules strictly:
@@ -98,13 +98,19 @@ def generate_sql(
             error_type="validation_error",
         )
 
-    resolved_key = (api_key if api_key is not None else GEMINI_API_KEY).strip()
-    resolved_model = (model if model is not None else GEMINI_MODEL).strip() or "gemini-3.5-flash-lite"
+    resolved_key = (
+        api_key if api_key is not None else get_setting("GEMINI_API_KEY", "")
+    ).strip()
+    resolved_model = (
+        (model if model is not None else get_setting("GEMINI_MODEL", "gemini-3.5-flash-lite"))
+        .strip()
+        or "gemini-3.5-flash-lite"
+    )
 
     if client is None:
         if not resolved_key or resolved_key == "your_gemini_api_key_here":
             raise LLMGenerationError(
-                "GEMINI_API_KEY is not configured. Add your API key to the .env file.",
+                "AI service is not configured. Set GEMINI_API_KEY in server environment variables or .env.",
                 error_type="config_error",
             )
         client = genai.Client(api_key=resolved_key)
